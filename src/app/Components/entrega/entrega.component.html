@@ -1,0 +1,25 @@
+<ion-item>
+  <ion-label>
+    Nombre de destinatirao
+  </ion-label>
+  <ion-input [disable]="bloqueado" aria-placeholder="Ingrese tu nombre" [value]="nombre" ></ion-input>
+</ion-item>
+<ion-item>
+  <ion-label>
+    Direccion de destinatario
+  </ion-label>
+  <ion-input [disable]="bloqueado" aria-placeholder="Ingrese tu direccion" [value]="direccion" ></ion-input>
+</ion-item>
+<ion-item>
+  <ion-label>
+    Telefono de destinatario
+  </ion-label>
+  <ion-input [disable]="bloqueado" aria-placeholder="Ingrese tu telefono" [value]="telefono" ></ion-input>
+</ion-item>
+<ion-item>
+  <ion-label>
+    Ciudad de destinatario
+  </ion-label>
+  <ion-input [disable]="bloqueado" aria-placeholder="Ingrese tu ciudad" [value]="ciudad" ></ion-input>
+</ion-item>
+<ion-button (click)="bloquear()">Bloquear</ion-button>

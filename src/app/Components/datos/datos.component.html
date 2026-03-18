@@ -1,0 +1,37 @@
+<div>
+  <ion-card>
+    <ion-card-title> Datos de Api </ion-card-title>
+
+    <ion-header>
+      <ion-button expand="block" (click)="toggleMostrar()"
+        >Mostrar informacion</ion-button
+      >
+    </ion-header>
+    <div *ngIf="mostrar; else sinDatos">
+      <ion-input
+        placeholder="Buscar nombre"
+        [(ngModel)]="nombreBuscar"
+      ></ion-input>
+
+      <ion-list>
+        <ion-item *ngFor="let persona of datos">
+          <ion-label>
+
+
+            <h2>id:{{ persona.id }}</h2>
+            <p>title: {{ persona.title }}</p>
+            <p>price: {{ persona.price }}</p>
+             <p>description: {{ persona.description }}</p>
+             <p>category: {{ persona.category }}</p>
+             <p>image: {{ persona.image }}</p>
+             <p>rating: {{ persona.rating.rate }}</p>
+      
+          </ion-label>
+        </ion-item>
+      </ion-list>
+    </div>
+    <ng-template #sinDatos>
+      <p>No hay datos para mostrar</p>
+    </ng-template>
+  </ion-card>
+</div>

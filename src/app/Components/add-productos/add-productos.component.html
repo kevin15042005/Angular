@@ -1,0 +1,53 @@
+<ion-item>
+  <ion-label> Nombre </ion-label>
+  <ion-input
+    [(ngModel)]="nombre"
+    placeholder="Ingrese el nombre del productos"
+  ></ion-input>
+</ion-item>
+
+<ion-item>
+  <ion-label> Precio </ion-label>
+  <ion-input
+    [(ngModel)]="precio"
+    aria-placeholder="Ingrese el precio a registrar"
+  ></ion-input>
+</ion-item>
+
+<ion-item>
+  <ion-label> Descripcion </ion-label>
+  <ion-input
+    [(ngModel)]="descripcion"
+    aria-placeholder="Ingrese la descripcion del producto"
+  ></ion-input>
+</ion-item>
+
+<ion-item>
+  <ion-label> urlImagen </ion-label>
+  <ion-input
+    [(ngModel)]="urlImagen"
+    aria-placeholder="Ingrese la URL de la imagen del producto"
+  ></ion-input>
+</ion-item>
+
+<ion-item>
+  <ion-label> Puntuacion  </ion-label>
+  <ion-input
+    [(ngModel)]="puntuacion"
+    aria-placeholder="Ingrese la puntuacion del producto"
+  ></ion-input>
+</ion-item>
+
+<ion-item>
+  <ion-label> Cantidad  de personas que puntuaron </ion-label>
+  <ion-input
+    [(ngModel)]="cantPersonas"
+    aria-placeholder="Ingrese el precio a registrar"
+  ></ion-input>
+</ion-item>
+
+<ion-button (click)="agregarProducto()"> Agregar Producto </ion-button>
+
+
+
+
