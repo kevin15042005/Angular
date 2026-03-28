@@ -1,0 +1,51 @@
+<ion-card>
+  <ion-card-title>Datos de Ingreso</ion-card-title>
+  <ion-label> Id </ion-label>
+
+  <ion-item>
+    <ion-input type="number" [(ngModel)]="nuevoProducto.id"></ion-input>
+  </ion-item>
+  <ion-label> Titulo</ion-label>
+  <ion-item>
+    <ion-input [(ngModel)]="nuevoProducto.title"></ion-input>
+  </ion-item>
+  <ion-label> Precio </ion-label>
+  <ion-item>
+    <ion-input type="number" [(ngModel)]="nuevoProducto.price"></ion-input>
+  </ion-item>
+  <ion-label> Descripcion </ion-label>
+  <ion-item>
+    <ion-input [(ngModel)]="nuevoProducto.description"></ion-input>
+  </ion-item>
+  <ion-label>Categoria  </ion-label>
+  <ion-item>
+    <ion-input [(ngModel)]="nuevoProducto.category"></ion-input>
+  </ion-item>
+  <ion-label>URL Imagen </ion-label>
+  <ion-item>
+    <ion-input [(ngModel)]="nuevoProducto.image"></ion-input>
+  </ion-item>
+  <ion-label> Rating </ion-label>
+  <ion-item>
+    <ion-input
+      type="number"
+      [(ngModel)]="nuevoProducto.rating.rate"
+    ></ion-input>
+  </ion-item>
+
+  <ion-button expand="block" (click)="agregarProducto()"
+    >Agregar Producto</ion-button
+  >
+</ion-card>
+<ion-list>
+  <ion-item *ngFor="let persona of datos">
+    <ion-label>
+      <h2>id: {{ persona.id }}</h2>
+      <p>price: {{ persona.price }}</p>
+      <p>description: {{ persona.description }}</p>
+      <p>category: {{ persona.category }}</p>
+      <p>rating: {{ persona.rating.rate }}</p>
+      <ion-img style="width: 400px; height: 400px;" [src]="persona.image" [alt]="persona.title"></ion-img>
+    </ion-label>
+  </ion-item>
+</ion-list>

@@ -1,17 +1,15 @@
 import { Component, OnInit } from '@angular/core';
-import { IonItem, IonInput, IonLabel, IonButton } from '@ionic/angular';
+import { IonItem, IonInput, IonLabel, IonButton, IonList, IonContent } from '@ionic/angular'; // Añadí IonList y IonContent para mejor estructura
 import { FormsModule } from '@angular/forms';
 
 @Component({
   selector: 'app-add-productos',
   templateUrl: './add-productos.component.html',
   styleUrls: ['./add-productos.component.scss'],
-  imports: [IonItem, IonInput, IonLabel, IonButton, FormsModule],
+  imports: [IonItem, IonInput, IonLabel, IonButton, IonList, IonContent, FormsModule],
   standalone: true,
 })
 export class AddProductosComponent implements OnInit {
-
-  constructor() { }
 
   nombre: string = "";
   precio: number = 0;
@@ -20,15 +18,19 @@ export class AddProductosComponent implements OnInit {
   puntuacion: number = 0;
   cantPersonas: number = 0;
 
+  constructor() { }
+
   ngOnInit() {
-
-    console.log(this.nombre);
-    console.log(this.precio)
-    console.log(this.descripcion)
-    console.log(this.urlImagen)
-    console.log(this.puntuacion)
-    console.log(this.cantPersonas)
-
+    console.log("Componente inicializado");
   }
 
+  agregarProducto() {
+    console.log("--- Nuevo Producto Registrado ---");
+    console.log("Nombre:", this.nombre);
+    console.log("Precio:", this.precio);
+    console.log("Descripción:", this.descripcion);
+    console.log("URL Imagen:", this.urlImagen);
+    console.log("Puntuación:", this.puntuacion);
+    console.log("Cant. Personas:", this.cantPersonas);
+  }
 }
